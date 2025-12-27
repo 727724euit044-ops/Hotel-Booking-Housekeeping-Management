@@ -1,0 +1,4 @@
+com\examly\springapp\SpringappApplication.class
+com\examly\springapp\repository\GuestRepo.class
+com\examly\springapp\repository\RoomRepo.class
+com\examly\springapp\repository\BookingRepo.class
